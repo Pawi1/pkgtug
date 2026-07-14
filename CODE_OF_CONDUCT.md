@@ -22,4 +22,4 @@ This project is a professional, technical community. We expect participants to b
 
 Maintainers may remove, edit, or reject contributions that violate these standards, and may ban participants who repeatedly or seriously breach them.
 
-Incidents can be reported to: pawel.rutkowski@vcn.pl. Reports will be handled promptly and confidentially.
+Incidents can be reported to: p.rutkow@o2.pl. Reports will be handled promptly and confidentially.
