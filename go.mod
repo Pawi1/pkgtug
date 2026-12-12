@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/briandowns/spinner v1.23.2
-	github.com/klauspost/compress v1.18.6
+	github.com/klauspost/compress v1.20.2
 	github.com/mattn/go-isatty v0.0.22
 	github.com/schollz/progressbar/v3 v3.19.0
 	github.com/ulikunitz/xz v0.5.15
